@@ -1,0 +1,4 @@
+Plan: freestanding C17 I/O printf for AArch64 Linux.
+Structure by feature: io/, platform/.
+Build: GNU make silent/V=1.
+Docs without extension. Licenses in licensed/.
