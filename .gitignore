@@ -1,0 +1,6 @@
+# Build artifacts
+*.o
+*.a
+*.so
+tests/test_printf_static
+tests/test_printf_shared
