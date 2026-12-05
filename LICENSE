@@ -1,0 +1,12 @@
+yupiter licensing
+
+This project is available under one of the following licenses.
+Choose the one that fits your use:
+
+  1. GPL-2.0      -> licensed/gpl2
+  2. LGPL-2.1     -> licensed/lgpl2
+  3. Apache-2.0   -> licensed/apache
+  4. MIT          -> licensed/mit
+
+Each source file carries a license header stating the terms.
+Full license texts are in the licensed/ directory (no file extension).
