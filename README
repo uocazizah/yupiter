@@ -1,0 +1,10 @@
+yupiter
+
+Freestanding C17 core library, AArch64 Linux.
+First feature: simple printf I/O.
+
+Build:
+  make          # silent
+  make V=1      # verbose
+
+License: see LICENSE and licensed/.
